@@ -24,7 +24,7 @@
 - ⚙️ Skilled in **ASP.NET Core**, **Entity Framework Core**, and **SQL Server** for backend development.
 - 🌐 Comfortable working with **MVC Architecture**, **RESTful APIs**, and layered (N-Tier) solutions.
 - 🧠 Always eager to learn new technologies, improve code quality, and contribute to impactful projects.
-- 🎓 Currently pursuing a **Bachelor's in Computer Science** – Thebes Academy (2021 – 2025).
+- 🎓 Bachelor's degree in **Computer Science and Artificial Intelligence** – Thebes Academy (2021 – 2025). GPA: 3.29
 
 
 ---
